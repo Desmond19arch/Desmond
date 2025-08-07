@@ -16,7 +16,7 @@ Welcome to my portfolio! I'm a junior Network, RF, and Systems Technician with h
 
 **Networking & RF**
 - Cisco (Routing, Switching, VLANs, ACLs)
-- MikroTik (Queues, Firewall, NAT)
+- MikroTik (Routing, Bridging, Queues, Firewall, NAT)
 - Mikrotik (Point-to-Point, Point-to-Multipoints RF links)
 - Ubiquiti (UniFi, Point-to-Point RF links)
 - GNS3, Packet Tracer, Winbox, Wireshark
