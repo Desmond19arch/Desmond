@@ -52,6 +52,6 @@ Welcome to my portfolio! I'm a junior Network, RF, and Systems Technician with h
 
 ## 📫 Contact Me
 
-- ✉️ Email: yourname@email.com  
-- 🔗 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)  
-- 💻 GitHub: [github.com/yourusername](https://github.com/yourusername)
+- ✉️ Email: odonkordesmond1999@gmail.com  
+- 🔗 LinkedIn: [linkedin.com/in/desmond-odonkor-091b7a242](https://www.linkedin.com/in/desmond-odonkor-091b7a242/)  
+- 💻 GitHub: https://github.com/Desmond19arch
